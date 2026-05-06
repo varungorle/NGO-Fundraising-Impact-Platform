@@ -1,0 +1,1 @@
+# NGO-Fundraising-Impact-Platform
